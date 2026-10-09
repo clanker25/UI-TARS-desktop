@@ -1,0 +1,15 @@
+{
+  "extends": "@electron-toolkit/tsconfig/tsconfig.node.json",
+  "compilerOptions": {
+    "target": "ES2022",
+    "noUncheckedIndexedAccess": true,
+    "forceConsistentCasingInFileNames": false,
+    "noImplicitOverride": false,
+    "resolveJsonModule": true,
+    "esModuleInterop": true
+  },
+  "exclude": [
+    "apps",
+    "packages"
+  ]
+}
