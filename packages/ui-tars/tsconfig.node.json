@@ -1,0 +1,9 @@
+{
+  "extends": "@electron-toolkit/tsconfig/tsconfig.node.json",
+  "compilerOptions": {
+    "target": "ES2022",
+    "noUncheckedIndexedAccess": false,
+    "noImplicitOverride": true
+  },
+  "exclude": ["apps", "packages"]
+}

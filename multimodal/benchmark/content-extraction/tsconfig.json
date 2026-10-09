@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "ES2015",
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": false,
+    "noEmitOnError": false,
+    "skipLibCheck": false,
+    "esModuleInterop": true,
+    "jsx": "react",
+    "noEmit": false,
+    "baseUrl": ".",
+    "paths": {
+      "@default-scope/*": [
+        "packages/*/src"
+      ]
+    }
+  }
+}
